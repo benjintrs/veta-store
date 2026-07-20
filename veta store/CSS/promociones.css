@@ -1,0 +1,197 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f8f5f2;
+overflow-x:hidden;
+}
+
+.titulo{
+height:90px;
+background:#e8d8c4;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 8%;
+position:sticky;
+top:0;
+z-index:1000;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.titulo h1{
+font-size:42px;
+color:#222;
+}
+
+nav{
+display:flex;
+gap:35px;
+}
+
+nav a{
+text-decoration:none;
+color:#222;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#b76e79;
+}
+
+.banner-promos{
+height:70vh;
+background:url('https://images.unsplash.com/photo-1483985988355-763728e1935b') center/cover;
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+}
+
+.banner-promos::before{
+content:'';
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.45);
+}
+
+.contenido-banner{
+position:relative;
+z-index:2;
+width:700px;
+max-width:90%;
+background:rgba(0,0,0,.45);
+backdrop-filter:blur(10px);
+padding:50px;
+border-radius:25px;
+text-align:center;
+color:#fff;
+}
+
+.contenido-banner h2{
+font-size:60px;
+margin-bottom:15px;
+}
+
+.contenido-banner p{
+font-size:22px;
+margin-bottom:25px;
+}
+
+.contenido-banner a{
+display:inline-block;
+padding:15px 35px;
+background:#b76e79;
+color:#fff;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+}
+
+.combos{
+width:90%;
+margin:80px auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:35px;
+}
+
+.combo{
+background:#fff;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+position:relative;
+transition:.4s;
+}
+
+.combo:hover{
+transform:translateY(-10px);
+}
+
+.combo img{
+width:100%;
+height:300px;
+object-fit:cover;
+}
+
+.combo h3{
+padding:15px;
+font-size:24px;
+}
+
+.combo p{
+padding:0 15px;
+color:#666;
+}
+
+.combo h4{
+padding:15px;
+font-size:24px;
+color:#b76e79;
+}
+
+.oferta{
+position:absolute;
+top:15px;
+left:15px;
+background:#dc3545;
+color:#fff;
+padding:8px 15px;
+border-radius:20px;
+font-weight:bold;
+}
+
+.btn-comprar{
+display:block;
+margin:15px;
+padding:12px;
+background:#b76e79;
+color:#fff;
+text-align:center;
+text-decoration:none;
+border-radius:30px;
+font-weight:600;
+}
+
+footer{
+background:#111;
+color:#fff;
+padding:25px;
+text-align:center;
+}
+
+@media(max-width:768px){
+
+.titulo{
+flex-direction:column;
+height:auto;
+padding:15px;
+}
+
+nav{
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+}
+
+.banner-promos{
+height:55vh;
+}
+
+.contenido-banner h2{
+font-size:35px;
+}
+
+.contenido-banner p{
+font-size:18px;
+}
+
+}
+
